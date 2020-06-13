@@ -1,0 +1,36 @@
+This page describes the major steps that need to be achieved to make it to a stable version 1.0. This list may change and it not in any strict order.
+
+- [x] ~~"Hello, World!" compiles.~~
+- [ ] Data types
+  - [x] ~~Fundamental types: bool, char, data, string and number.~~
+  - [ ] Arrays.
+  - [ ] Maps.
+- [x] Expressions
+  - [x] ~~Arithmetic: `+`, `-`, `*`, `/` and `%`.~~
+  - [x] ~~Logical: `and`, `or` and `not`.~~
+  - [x] ~~Comparison: `==`, `!=`, `>`, `<`, `<=` and `>=`.~~
+- [x] ~~Variables~~
+- [ ] Control flow
+  - [ ] If
+  - [ ] Loops
+  - [ ] Switch
+- [ ] Functions
+- [ ] Error handling
+  - [ ] Parser locations on bad syntax.
+- [ ] Importing
+- [ ] Tools
+  - [ ] Building a binary (`ok build`)
+  - [ ] Generating documentation (`ok doc`)
+  - [ ] Testing (`ok test`)
+- [ ] Concurrency
+- [ ] Standard library
+  - [ ] Reflection.
+  - [ ] JSON.
+  - [ ] Strings.
+  - [ ] Sorting.
+  - [ ] Time.
+  - [ ] Math.
+  - [ ] File reading/writing.
+  - [ ] Environment variables.
+  - [ ] Logging.
+  - [ ] HTTP server/client.
