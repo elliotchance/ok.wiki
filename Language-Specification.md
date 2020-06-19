@@ -188,6 +188,12 @@ Examples:
 - `"hello world"` - a string containing 11 characters.
 
 
+Maps
+----
+
+Maps store an unordered collection of key-value pairs. The keys are strings and must be unique within the same map. The values can be of any type and there is no restriction on duplicate values.
+
+
 Operators
 ---------
 
