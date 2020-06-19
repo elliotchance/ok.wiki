@@ -3,17 +3,18 @@ This page describes the major steps that need to be achieved to make it to a sta
 - [x] ~~"Hello, World!" compiles.~~
 - [ ] Data types
   - [x] ~~Fundamental types: bool, char, data, string and number.~~
-  - [ ] Arrays.
+  - [x] ~~Arrays.~~
   - [ ] Maps.
+  - [ ] Multidimentional types.
 - [x] Expressions
   - [x] ~~Arithmetic: `+`, `-`, `*`, `/` and `%`.~~
   - [x] ~~Logical: `and`, `or` and `not`.~~
   - [x] ~~Comparison: `==`, `!=`, `>`, `<`, `<=` and `>=`.~~
 - [x] ~~Variables~~
-- [ ] Control flow
-  - [ ] If
-  - [ ] Loops
-  - [ ] Switch
+- [x] ~~Control flow~~
+  - [x] ~~If~~
+  - [x] ~~Loops~~
+  - [x] ~~Switch~~
 - [ ] Functions
 - [ ] Error handling
   - [ ] Parser locations on bad syntax.
