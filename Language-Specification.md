@@ -13,8 +13,8 @@ Arrays are an ordered sequence of values.
 Built-in Functions
 ------------------
 
-- `print(...any)` - Prints a single line with each argument separated by a
-space.
+- `len(any)` - Return the number of elements in an array or map.
+- `print(...any)` - Prints a single line with each argument separated by a space.
 
 Comments
 --------
