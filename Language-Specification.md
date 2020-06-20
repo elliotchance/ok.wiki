@@ -120,6 +120,21 @@ one of:
 3. [expression](#Expressions) [binary operator](#Operators) [expression](#Expressions).
 4. [unary operator](#Operators) [expression](#Expressions).
 
+Functions
+---------
+
+1. `func <name>(<args>...) { <statements> }`
+2. `func <name>(<args>...) <type> { <statements> }`
+3. `func <name>(<args>...) (<types>...) { <statements> }`
+
+Where:
+
+- **name** must be a valid literal.
+- **name** must be unique (case-sensitive) within the same package.
+- **args** can have zero or more elements. Each element must have a name followed by a type. The argument names must be unique within this set of arguments.
+- If a function returns multiple types, they must be comma-separated and be enclosed in parentheses (`()`).
+- The **statements** may be empty.
+
 Literals
 --------
 
