@@ -69,6 +69,12 @@ block):
 - `break` will cause the loop to stop immediately and proceed with the code
 after the loop.
 
+**condition** may be in one of three forms:
+
+1. An expression that must be of type `bool`.
+2. `<k> in <expression>` - A key iterator.
+3. `<k>, <v> in <expression>` - A key and value iterator.
+
 ### Switch
 
 1. `switch { <case>... }`
