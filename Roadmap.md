@@ -4,7 +4,7 @@ This page describes the major steps that need to be achieved to make it to a sta
 - [ ] Data types
   - [x] ~~Fundamental types: bool, char, data, string and number.~~
   - [x] ~~Arrays.~~
-  - [ ] Maps.
+  - [x] ~~Maps.~~
   - [ ] Multidimentional types.
 - [x] Expressions
   - [x] ~~Arithmetic: `+`, `-`, `*`, `/` and `%`.~~
@@ -22,7 +22,7 @@ This page describes the major steps that need to be achieved to make it to a sta
 - [ ] Tools
   - [ ] Building a binary (`ok build`)
   - [ ] Generating documentation (`ok doc`)
-  - [ ] Testing (`ok test`)
+  - [x] ~~Testing (`ok test`)~~
 - [ ] Concurrency
 - [ ] Standard library
   - [ ] Reflection.
