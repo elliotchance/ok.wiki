@@ -16,6 +16,10 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [x] ~~Loops~~
   - [x] ~~Switch~~
 - [ ] Functions
+  - [x] ~~Callable.~~
+  - [ ] Nested.
+  - [ ] As objects.
+  - [ ] As interfaces.
 - [ ] Error handling
   - [ ] Parser locations on bad syntax.
 - [ ] Importing
