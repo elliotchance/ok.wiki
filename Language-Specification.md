@@ -166,37 +166,19 @@ Examples:
 
 ### Numbers
 
-Numbers can be represented in two forms. Each allows an optional proceeding
-negative sign:
+Numbers can be represented in two forms. Each allows an optional proceeding negative sign:
 
 - Integers: `1234`, `0`, `-230`, etc.
 - Decimals: `1.23`, `17.0`, `0.0001`, etc.
 
-Numbers are exact (unlike IEEE 754 floating point approximations) and have no
-practical limitation in magnitude or precision. The precision of a number can be
-defined explicitly in the literal based on the number of digits after the `.`,
-including zeros:
+Numbers are exact (unlike IEEE 754 floating-point approximations). Values and calculations do have a limitation of 20 significant figures. Provided you are not using extremely small or large values your calculations will be as precise as possible within these limitations.
 
-- `12` - precision is 0.
-- `12.3` - precision is 1.
-- `12.00` - precision is 2.
-
-Zeros on the left will always be removed. For example `0012.3` will be reduced
-to `12.3`. However, zeros on the right will never be removed because that would
-modify the precision. For example `0.1300` will remain as such. This represents
-a decimal with a precision of 4.
-
-Numbers cannot start with a `.`. For example `.1` is not valid. However, `0.1`
-is valid.
-
-When printing numbers the precision is preserved. So `1.300` will also display
-as `1.300`.
-
-Number have the value of a negative zero (`-0`). This is always normalised as
-`0`.
-
-Divide and remainder with a denominator of zero (ie. division by zero) will
-raise an error.
+- Zeros on the left will always be removed. For example `0012.3` will be reduced to `12.3`.
+- Zeros on the right (after the decimal point) will also be removed. For example `0.1300` will be reduced to `0.13`.
+- Numbers cannot start with a `.`. For example `.1` is not valid. However, `0.1` is valid.
+- When printing numbers the precision is based on the value, following the first two rules described above. So `1.300` will display as `1.3`.
+- There is no negative zero (`-0`). This is always normalized as `0`.
+- Divide and remainder with a denominator of zero (ie. division by zero) will raise an error.
 
 ### Strings
 
