@@ -1,4 +1,4 @@
-This page describes the major steps that need to be achieved to make it to a stable version 1.0. This list may change and it not in any strict order.
+This page describes the major steps that need to be achieved to make it to a stable version 1.0.0. This list may change and it not in any strict order.
 
 - [x] ~~"Hello, World!" compiles.~~
 - [ ] Data types
@@ -22,7 +22,7 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [ ] As interfaces.
 - [ ] Error handling
   - [ ] Parser locations on bad syntax.
-- [ ] Importing
+- [x] Importing
 - [ ] Tools
   - [ ] Building a binary (`ok build`)
   - [ ] Generating documentation (`ok doc`)
@@ -30,7 +30,6 @@ This page describes the major steps that need to be achieved to make it to a sta
 - [ ] Concurrency
 - [ ] Standard library
   - [ ] Reflection.
-  - [ ] JSON.
   - [ ] Strings.
   - [ ] Sorting.
   - [ ] Time.
