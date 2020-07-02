@@ -6,7 +6,7 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [x] ~~Arrays.~~
   - [x] ~~Maps.~~
   - [ ] Multidimentional types.
-- [x] Expressions
+- [x] ~~Expressions~~
   - [x] ~~Arithmetic: `+`, `-`, `*`, `/` and `%`.~~
   - [x] ~~Logical: `and`, `or` and `not`.~~
   - [x] ~~Comparison: `==`, `!=`, `>`, `<`, `<=` and `>=`.~~
@@ -22,10 +22,10 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [ ] As interfaces.
 - [ ] Error handling
   - [ ] Parser locations on bad syntax.
-- [x] Importing
-- [ ] Tools
-  - [ ] Building a binary (`ok build`)
-  - [ ] Generating documentation (`ok doc`)
+- [x] ~~Importing~~
+- [x] ~~Tools~~
+  - [x] ~~Building a binary (`ok build`)~~
+  - [x] ~~Generating documentation (`ok doc`)~~
   - [x] ~~Testing (`ok test`)~~
 - [ ] Concurrency
 - [ ] Standard library
@@ -33,7 +33,7 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [ ] Strings.
   - [ ] Sorting.
   - [ ] Time.
-  - [ ] Math.
+  - [x] ~~Math.~~
   - [ ] File reading/writing.
   - [ ] Environment variables.
   - [ ] Logging.
