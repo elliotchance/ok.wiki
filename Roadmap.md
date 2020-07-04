@@ -18,10 +18,10 @@ This page describes the major steps that need to be achieved to make it to a sta
 - [ ] Functions
   - [x] ~~Callable.~~
   - [ ] Nested.
-  - [ ] As objects.
+  - [x] ~~As objects.~~
   - [ ] As interfaces.
-- [ ] Error handling
-  - [ ] Parser locations on bad syntax.
+- [x] ~~Error handling~~
+  - [x] ~~Parser locations on bad syntax.~~
 - [x] ~~Importing~~
 - [x] ~~Tools~~
   - [x] ~~Building a binary (`ok build`)~~
