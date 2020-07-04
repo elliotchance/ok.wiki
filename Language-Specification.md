@@ -135,6 +135,31 @@ Where:
 - If a function returns multiple types, they must be comma-separated and be enclosed in parentheses (`()`).
 - The **statements** may be empty.
 
+Interpolation
+-------------
+
+TODO: This needs improvement.
+
+Interpolation allows expressions of any type to be embedded in strings:
+
+```
+name = "Bob"
+print("Hello, {name}. How are you?")
+```
+
+Interpolation can be used with any expression. The result doesn't even have to be a string.
+
+```
+print("3 + 5 = {3+5}")
+```
+
+The spaces added between {} are not required but might be easier to read.
+
+```
+total = 3.557
+print("The total is ${ math.Round(total, 2) }")
+```
+
 Literals
 --------
 
