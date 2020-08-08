@@ -17,7 +17,7 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [x] ~~Switch~~
 - [ ] Functions
   - [x] ~~Callable.~~
-  - [ ] Nested.
+  - [x] ~~Nested.~~
   - [x] ~~As objects.~~
   - [ ] As interfaces.
 - [x] ~~Error handling~~
@@ -30,7 +30,7 @@ This page describes the major steps that need to be achieved to make it to a sta
 - [ ] Concurrency
 - [ ] Standard library
   - [ ] Reflection.
-  - [ ] Strings.
+  - [x] ~~Strings.~~
   - [ ] Sorting.
   - [ ] Time.
   - [x] ~~Math.~~
