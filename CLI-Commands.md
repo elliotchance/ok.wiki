@@ -1,0 +1,6 @@
+* [asm](https://github.com/elliotchance/ok/wiki/Command:-asm)
+* [build](https://github.com/elliotchance/ok/wiki/Command:-build)
+* [doc](https://github.com/elliotchance/ok/wiki/Command:-doc)
+* [run](https://github.com/elliotchance/ok/wiki/Command:-run)
+* [test](https://github.com/elliotchance/ok/wiki/Command:-test)
+* [version](https://github.com/elliotchance/ok/wiki/Command:-version)
