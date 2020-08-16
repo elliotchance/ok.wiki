@@ -1,5 +1,8 @@
 Welcome to the ok wiki!
 
+### Getting Started
+
+- [Installation](https://github.com/elliotchance/ok/wiki/Installation)
 - [IDE Support](https://github.com/elliotchance/ok/wiki/IDE-Support)
 - [Frequently Asked Questions (FAQ)](https://github.com/elliotchance/ok/wiki/FAQ)
 - [CLI](https://github.com/elliotchance/ok/wiki/CLI)
@@ -9,5 +12,8 @@ Welcome to the ok wiki!
   * [run](https://github.com/elliotchance/ok/wiki/CLI#run)
   * [test](https://github.com/elliotchance/ok/wiki/CLI#test)
   * [version](https://github.com/elliotchance/ok/wiki/CLI#version)
+
+### Language
+
 - [Language Specification](https://github.com/elliotchance/ok/wiki/Language-Specification)
 - [Roadmap](https://github.com/elliotchance/ok/wiki/Roadmap)
