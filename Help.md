@@ -1,0 +1,1 @@
+The best way to get help, whether it be for a bug, feature or general question is to [open an issue](https://github.com/elliotchance/ok/issues/new).
