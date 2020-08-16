@@ -1,0 +1,1 @@
+`ok version` will show the current version and the date it was built.
