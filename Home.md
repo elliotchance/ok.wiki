@@ -3,6 +3,7 @@ Welcome to the ok wiki!
 ### Getting Started
 
 - [Installation](https://github.com/elliotchance/ok/wiki/Installation)
+- [Learn By Example](https://github.com/elliotchance/ok/wiki/Learn-By-Example)
 - [IDE Support](https://github.com/elliotchance/ok/wiki/IDE-Support)
 - [Frequently Asked Questions (FAQ)](https://github.com/elliotchance/ok/wiki/FAQ)
 - [CLI](https://github.com/elliotchance/ok/wiki/CLI)
