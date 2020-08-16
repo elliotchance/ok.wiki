@@ -1,5 +1,6 @@
 Welcome to the ok wiki!
 
+- [IDE Support](https://github.com/elliotchance/ok/wiki/IDE-Support)
 - [Frequently Asked Questions (FAQ)](https://github.com/elliotchance/ok/wiki/FAQ)
 - [CLI](https://github.com/elliotchance/ok/wiki/CLI)
   * [asm](https://github.com/elliotchance/ok/wiki/CLI#asm)
