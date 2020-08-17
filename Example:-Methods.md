@@ -16,7 +16,7 @@ func Rectangle(width, height number) Rectangle {
 func main() {
     r = Rectangle(10, 5)
 
-    print("area: { r.Area() }")
+    print("area:  { r.Area() }")
     print("perim: { r.Perim() }")
 }
 ```
