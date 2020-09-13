@@ -15,11 +15,11 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [x] ~~If~~
   - [x] ~~Loops~~
   - [x] ~~Switch~~
-- [ ] Functions
+- [X] Functions
   - [x] ~~Callable.~~
   - [x] ~~Nested.~~
   - [x] ~~As objects.~~
-  - [ ] As interfaces.
+  - [x] ~~As interfaces.~~
 - [x] ~~Error handling~~
   - [x] ~~Parser locations on bad syntax.~~
 - [x] ~~Importing~~
@@ -29,7 +29,7 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [x] ~~Testing (`ok test`)~~
 - [ ] Concurrency
 - [ ] Standard library
-  - [ ] Reflection.
+  - [x] ~~Reflection.~~
   - [x] ~~Strings.~~
   - [ ] Sorting.
   - [ ] Time.
