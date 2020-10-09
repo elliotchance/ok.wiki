@@ -8,6 +8,7 @@ Welcome to the ok wiki!
 - [IDE Support](https://github.com/elliotchance/ok/wiki/IDE-Support)
 - [Frequently Asked Questions (FAQ)](https://github.com/elliotchance/ok/wiki/FAQ)
 - [CLI Commands](https://github.com/elliotchance/ok/wiki/CLI-Commands)
+- [Testing](https://github.com/elliotchance/ok/wiki/Testing)
 - [Help](https://github.com/elliotchance/ok/wiki/Help)
 
 ### Language
