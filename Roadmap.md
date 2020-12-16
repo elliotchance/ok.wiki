@@ -32,9 +32,10 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [x] ~~Reflection.~~
   - [x] ~~Strings.~~
   - [ ] Sorting.
-  - [x] Time.
+  - [x] ~~Time.~~
   - [x] ~~Math.~~
-  - [x] File reading/writing.
-  - [x] Environment variables.
+  - [x] ~~File reading/writing.~~
+  - [x] ~~Environment variables.~~
   - [ ] Logging.
+  - [ ] JSON.
   - [ ] HTTP server/client.
