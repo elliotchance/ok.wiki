@@ -9,6 +9,7 @@ Welcome to the ok wiki!
 - [Frequently Asked Questions (FAQ)](https://github.com/elliotchance/ok/wiki/FAQ)
 - [CLI Commands](https://github.com/elliotchance/ok/wiki/CLI-Commands)
 - [Testing](https://github.com/elliotchance/ok/wiki/Testing)
+  - [Travis CI](https://github.com/elliotchance/ok/wiki/Travis-CI)
 - [Help](https://github.com/elliotchance/ok/wiki/Help)
 
 ### Language
