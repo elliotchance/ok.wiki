@@ -32,9 +32,9 @@ This page describes the major steps that need to be achieved to make it to a sta
   - [x] ~~Reflection.~~
   - [x] ~~Strings.~~
   - [ ] Sorting.
-  - [ ] Time.
+  - [x] Time.
   - [x] ~~Math.~~
-  - [ ] File reading/writing.
-  - [ ] Environment variables.
+  - [x] File reading/writing.
+  - [x] Environment variables.
   - [ ] Logging.
   - [ ] HTTP server/client.
