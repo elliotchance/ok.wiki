@@ -10,6 +10,7 @@ Welcome to the ok wiki!
 - [CLI Commands](https://github.com/elliotchance/ok/wiki/CLI-Commands)
 - [Testing](https://github.com/elliotchance/ok/wiki/Testing)
   - [Travis CI](https://github.com/elliotchance/ok/wiki/Travis-CI)
+- [Packages](https://github.com/elliotchance/ok/wiki/Packages)
 - [Help](https://github.com/elliotchance/ok/wiki/Help)
 
 ### Language
