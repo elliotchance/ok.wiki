@@ -3,3 +3,5 @@ The doc tool will generate Github-friendly Markdown for a package. To see what t
 ```bash
 ok doc my/package
 ```
+
+See [Documentation](https://github.com/elliotchance/ok/wiki/Documentation).
