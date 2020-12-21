@@ -12,6 +12,7 @@ Welcome to the ok wiki!
   - [Travis CI](https://github.com/elliotchance/ok/wiki/Travis-CI)
 - [Packages](https://github.com/elliotchance/ok/wiki/Packages)
 - [Help](https://github.com/elliotchance/ok/wiki/Help)
+- [Documentation](https://github.com/elliotchance/ok/wiki/Documentation)
 
 ### Language
 
