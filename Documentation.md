@@ -1,5 +1,3 @@
-# ok doc
-
 Basic usage of the `ok doc` tool will generate and display docs in [Markdown format](https://www.markdownguide.org/basic-syntax/):
 
 ```bash
