@@ -1,3 +1,13 @@
+So, what's the deal with OK?
+
+**Type system** allows for [strongly typed](#strongly-typed) with a simplified set of types. All interfaces are implicit, so all functions are always repluggable.
+
+**Testing** with [first-class testing](#first-class-testing) support.
+
+**Portability** with ok as [a single binary](#everything-in-a-single-binary) and can also compile your program into a standalone binary.
+
+**Safety** with no nil/null values, no impossible type casting and no shared/global memory.
+
 Strongly Typed
 --------------
 
